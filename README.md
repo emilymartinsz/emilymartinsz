@@ -72,16 +72,6 @@ const emily = {
 
 ---
 
-### 💼 Experience & Education
-
-- **Daniel Frederighi Advogados Associados** — *AI & Technology Intern* (`Apr 2026 – Present`)
-  - Web apps & interfaces with React, JavaScript APIs, n8n workflows, Webhooks, AI agents (Claude Code), VPS hosting, Docker & GitHub Actions CI/CD.
-- **Centro Universitário UNA** — *Systems Analysis and Development* (`2nd semester`)
-- **Smart Caixa** — *Administrative Assistant* (`2025 – Mar 2026`) · Data analysis, billing & operational control.
-- **Metrum** — *Office Assistant* (`Jan 2024 – Sep 2025`) · Sales Engineering support, technical budgets & margin spreadsheets.
-
----
-
 ### 🚀 Featured Projects
 
 | Project | Description |
