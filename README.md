@@ -2,9 +2,6 @@
   <a href="https://www.linkedin.com/in/emily-martins-sousa-a1b3642b7">
     <img align="left" height="20" src="https://img.shields.io/badge/Focus-AI%20%7C%20Automation%20%7C%20Web-1f6feb?style=flat-square" alt="Focus" />
   </a>
-  <a href="https://github.com/emilymartinsz">
-    <img align="right" height="20" src="https://komarev.com/ghpvc/?username=emilymartinsz&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
-  </a>
 </p>
 
 <br clear="both" />
