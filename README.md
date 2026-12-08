@@ -28,7 +28,6 @@
     <img height="28" src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
     <img height="28" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
     <img height="28" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
-    <img height="28" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
     <img height="28" src="https://img.shields.io/badge/Supabase-0D1117?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
     <img height="28" src="https://img.shields.io/badge/JWT-0D1117?style=for-the-badge&logo=jsonwebtokens&logoColor=FB015B" alt="JWT" />
   </p>
@@ -63,10 +62,10 @@ const emily = {
     location: "Belo Horizonte - MG, Brazil 🇧🇷",
     role: "AI & Technology Intern",
     education: "Systems Analysis and Development (2nd semester) @ UNA",
-    languages: ["JavaScript", "SQL", "HTML", "CSS"],
+    languages: ["JavaScript"],
     technologies: {
         frontend: ["React", "HTML5", "CSS3", "JavaScript"],
-        backendAndDb: ["REST APIs", "PostgreSQL", "Supabase", "JWT"],
+        backendAndDb: ["REST APIs", "Supabase", "SQL", "JWT"],
         aiAndAutomation: ["n8n", "Webhooks", "LLMs", "Gemini", "OpenRouter", "Claude Code"],
         infraAndDevOps: ["Docker", "VPS", "Self-hosting", "GitHub Actions", "Cloudflare", "Git"]
     },
@@ -86,10 +85,10 @@ const emily = {
     localizacao: "Belo Horizonte - MG, Brasil 🇧🇷",
     cargoAtual: "Estagiária em Inteligência Artificial / Tecnologia",
     formacao: "Análise e Desenvolvimento de Sistemas (2º período) @ Centro Universitário UNA",
-    linguagens: ["JavaScript", "SQL", "HTML", "CSS"],
+    linguagens: ["JavaScript"],
     tecnologias: {
         frontend: ["React", "HTML5", "CSS3", "JavaScript"],
-        backendEBanco: ["APIs REST", "PostgreSQL", "Supabase", "JWT"],
+        backendEBanco: ["APIs REST", "Supabase", "SQL", "JWT"],
         iaEAutomacao: ["n8n", "Webhooks", "LLMs", "Gemini", "OpenRouter", "Claude Code"],
         infraEDevOps: ["Docker", "VPS", "Self-hosting", "GitHub Actions", "Cloudflare", "Git"]
     },
