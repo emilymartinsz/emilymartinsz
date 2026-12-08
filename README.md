@@ -16,14 +16,6 @@
   </a>
 
   <p>
-    <a href="https://www.linkedin.com/in/emily-martins-sousa-a1b3642b7"><code>[ LinkedIn ]</code></a>
-    &nbsp;·&nbsp;
-    <a href="mailto:emilynataly01@gmail.com"><code>[ Email ]</code></a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/emilymartinsz?tab=repositories"><code>[ Repositories ]</code></a>
-  </p>
-
-  <p>
     <code>[ AI & Tech Intern · Web, Automation & Docker · Belo Horizonte, Brazil 🇧🇷 ]</code><br/>
     <code>[ Estagiária em IA & Tecnologia · Desenvolvimento Web, Automações & Self-hosting ]</code>
   </p>
